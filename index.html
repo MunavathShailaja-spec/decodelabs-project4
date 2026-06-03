@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brew Haven</title>
+
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+      <nav class="navbar">
+        <div class="logo">☕ Brew Haven</div>
+
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <!-- Hamburger Menu -->
+        <div class="menu-toggle">☰</div>
+      </nav>
+    </header>
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <h1>Freshly Brewed Happiness</h1>
+
+        <p>
+          Experience the rich aroma and taste of handcrafted coffee made with
+          love and premium beans.
+        </p>
+
+        <button>Order Now</button>
+      </div>
+
+      <div class="hero-image">
+        <img
+          src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1200&auto=format&fit=crop"
+          alt="Coffee Image"
+        />
+      </div>
+    </section>
+
+    <section class="features">
+      <h2>Why Choose Us</h2>
+
+      <div class="feature-container">
+        <div class="feature-box">
+          <h3>Premium Beans</h3>
+          <p>Freshly sourced premium coffee beans.</p>
+        </div>
+
+        <div class="feature-box">
+          <h3>Cozy Ambience</h3>
+          <p>Comfortable and aesthetic environment.</p>
+        </div>
+
+        <div class="feature-box">
+          <h3>Fast Service</h3>
+          <p>Quick and friendly customer service.</p>
+        </div>
+      </div>
+    </section>
+    <!-- ================= MENU SECTION ================= -->
+
+    <!-- ================= MENU SECTION ================= -->
+    <section class="admin-panel">
+      <h2>Add New Coffee</h2>
+
+      <input type="text" id="coffee-name" placeholder="Coffee Name" />
+      <input type="number" id="coffee-price" placeholder="Price" />
+      <input type="text" id="coffee-description" placeholder="Description" />
+      <input type="text" id="coffee-image" placeholder="Image URL" />
+
+      <button id="add-coffee-btn">Add Coffee</button>
+    </section>
+    <section class="menu" id="menu">
+      <h2>Popular Coffee</h2>
+
+      <div class="menu-container" id="coffee-container"></div>
+    </section>
+
+    <!-- ================= CART SECTION ================= -->
+
+    <section class="cart-section">
+      <h2>Your Cart 🛒</h2>
+
+      <div id="cart-items">
+        <p>No items added yet.</p>
+      </div>
+
+      <h3>Total: ₹<span id="cart-total">0</span></h3>
+
+      <button id="place-order-btn">Place Order</button>
+    </section>
+
+    <!-- ================= ABOUT SECTION ================= -->
+
+    <section class="about" id="about">
+      <div class="about-text">
+        <h2>About Us</h2>
+
+        <p>
+          At Brew Haven, we serve premium quality coffee crafted with passion.
+          Our goal is to create a cozy space where every sip feels special.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= REVIEW SECTION ================= -->
+
+    <section class="reviews" id="reviews">
+      <h2>Customer Reviews</h2>
+
+      <div class="review-container">
+        <div class="review-card">
+          <p>“Best coffee shop ever! The ambiance and coffee are amazing.”</p>
+
+          <h4>- Sarah</h4>
+        </div>
+
+        <div class="review-card">
+          <p>“Absolutely loved the cappuccino and the service.”</p>
+
+          <h4>- John</h4>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer id="contact">
+      <h3>☕ Brew Haven</h3>
+
+      <p>Email: brewhaven@gmail.com</p>
+
+      <p>Phone: +91 9876543210</p>
+
+      <div class="social-icons">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">Twitter</a>
+      </div>
+
+      <p>© 2026 Brew Haven. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript Link -->
+    <script src="script.js"></script>
+  </body>
+</html>
